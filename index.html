@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix-clone</title>
+</head>
+<style>
+    .curve {
+        width: 100%;
+        height: 120px;
+        z-index: 2;
+        background: radial-gradient(50% 500% at 50% -420%,
+                rgba(153, 68, 186, 0.4) 80%,
+                rgba(0, 0, 0, 0.1) 100%), black;
+        border-top-left-radius: 92% 100%;
+        border-top-right-radius: 92% 100%;
+    }
+    .tab{
+        background: 
+                rgba(64, 97, 231, 0.4) ;
+                rgba(0, 0, 0, 0.1) ;
+    }
+</style>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <div class="w-screen h-screen bg-black text-white overflow-x-hidden ">
+        <div class="w-[100vw] h-[100vh] bg-[url(bgimage.jpg)] bg-cover  ">
+            <div class="w-[100vw] h-[100vh]  bg-black/70">
+                <!--navbar -->
+                <header>
+                    <div class=" text-red-700 font-extrabold text-5xl  ml-40  h-[60px] flex justify-between p-7 ">
+                        NETFLIX
+                        <div class="w-[350px] h-[34px] items-center flex  ">
+                            <div
+                                class="w-[124px] h-[32px] bg-black/40  border-[0.1px] rounded-sm text-normal text-white items-center   ">
+                                <select name="languageselect" class="text-sm flex  ">
+                                    <option lang="en" label="English" value="en-IN" class="text-black ">English</option>
+                                    <option lang="hi" label="हिन्दी" value="hi-IN " class="text-black">हिन्दी</option>
+                                </select>
+                            </div>
+                            <button
+                                class=" text-white bg-[#e50914] w-[76px] h-[32px] text-[0.875rem] text-10xl rounded-md ">Sign
+                                in</button>
+                        </div>
+                    </div>
+                </header>
+                <!--nav complete-->
+                <!--center part-->
+                <div class="text-center mt-[200px]">
+                    <div class="text-6xl font-extrabold">Unlimited movies,TV<br> shows and more </div>
+                    <div class="text-xl mt-[15px] font-bold">Starts at ₹149. Cancel at any time.</div>
+                    <div class="mt-[20px]">Ready to watch? Enter your email to create or restart your membership.</div>
+                    <div>
+                        <div class="mt-[25px] flex  justify-center gap-[3px] ml-[20px]">
+                            <input type="email" placeholder="Email address"
+                                class="border-[0.1px] border-white/40 placeholder-white/70 placeholder:text-[20px] w-[450px] h-[55px] pl-[10px] bg-black/50 rounded-md text-left pl-[10px]">
+                            <button
+                                class="w-[200px] h-[55px] bg-[#e50914] rounded-md font-bold text-xl border-black border-[0.5px]">Get
+                                Started ></button>
+                        </div>
+                    </div>
+                </div>
+                <!--center part complete-->
+
+                <!--curve vala part-->
+
+                <div class="curve  mt-[170px] border-t-[3px] border-pink-600">
+                    <h1 class="font-bold text-2xl ml-[150px] mt-[80px]">Trending Now</h1>
+
+                </div>
+                <!--curve vala part end-->
+
+            </div>
+            <div class="bg-black w-[100vw] h-[200vh] ">
+                <!--images ka part-->
+                <div class="relative  mt-[50px]">
+        <div class="w-[900px] h-[280px]  overflow-auto mx-[auto] flex ">
+            <div class="flex h-[100%] items-center gap-5">
+                
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(1stimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(2ndimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(3rdimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(4thimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(5thimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(6himage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(7thimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(8thimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(9thimage.jpg)] bg-cover rounded-md"></div></div>
+                   <div class="min-w-[25px]"> <div class="mx-[auto]  hove:scale-105 w-[200px] h-[250px] bg-[url(10thimage.jpg)] bg-cover rounded-md"></div></div>
+
+            </div>
+        </div>
+       <!--image part complete-->
+
+                 </div>
+                    <!--More reasons to join-->
+                    <h4 class="text-xl font-bold ml-[150px] p-[20px]">More reasons to join</h4>
+                    <div class=" text-xl font-bold ml-[200px] flex  gap-[20px]"> 
+                        <div class=" tab w-[250px] h-[250px] border-black p-5 rounded-md" ><h1>Enjoy on your TV</h1> <h5 class="text-sm mt-[25px]">Watch on smart TVs, PlayStation,<br> Xbox, Chromecast, Apple TV, Blu- <br> players and more.</h5></div>
+                        <div class=" tab w-[250px] h-[250px] border-black p-5 rounded-md" ><h1>Download your shows <br> to watch offline</h1> <h5 class="text-sm mt-[25px]">Save your favourites easily and <br> always have something to watch.</h5></div>
+                        <div class=" tab w-[250px] h-[250px] border-black p-5 rounded-md" ><h1>Watch everywhere</h1><h5 class="text-sm mt-[25px]">Stream unlimited movies and TV <br> shows on your phone,<br> tablet, laptop</h5></div>
+                        <div class=" tab w-[250px] h-[250px] border-black p-5 rounded-md" ><h1>Create profiles for kids</h1><h5 class="text-sm mt-[25px]">Send kids on adventures with their <br> favourite characters in a space</h5></div>
+
+                    </div>
+
+                    <!--Frequently Asked Questions-->
+                     <h4 class="text-xl font-bold ml-[150px] p-[20px]">Frequently Asked Questions</h4>
+
+                    <div class="text-xl font-bold ml-[150px]">
+                        <ul class="gap-[10px]">
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">What is Netflix ?</li><br>
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">How much does Netflix cost ?</li><br>
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">Where iI can watch ?</li><br>
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">How do I cancel ?</li><br>
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">What I can watch on netflix ?</li><br>
+                        <li class="type-none w-[70vw] h-[50px] bg-gray-700 p-3">Is Netflix good for kids?</li><br>
+                        </ul>
+                    </div>
+
+                    <!--Footer-->
+                    <div class="text-normal font-bold ml-[450px] mt-[50px]">Ready to watch? Enter your email to create or restart your membership.</div>
+                    <div>
+                        <div class="mt-[25px] flex  justify-center gap-[3px] ml-[20px]">
+                            <input type="email" placeholder="Email address"
+                                class="border-[0.1px] border-white/40 placeholder-white/70 placeholder:text-[20px] w-[450px] h-[55px] pl-[10px] bg-black/50 rounded-md text-left pl-[10px]">
+                            <button
+                                class="w-[200px] h-[55px] bg-[#e50914] rounded-md font-bold text-xl border-black border-[0.5px]">Get
+                                Started ></button>
+                        </div>
+                    </div>
+
+                    <p class="text-normal ml-[150px] mt-[50px]">Questions? Call 000-800-919-1743</p>
+
+                    <div class="ml-[50px] flex justify-evenly text-normal mt-[20px] ">
+                        <div >
+                            <ul>
+                                <li><u>FAQ</u></li>
+                                <li><u>Investor Relations</u></li>
+                                <li><u>Privacy</u></li>
+                                <li><u>Speed Test</u></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <ul>
+                                <li><u>Help Centre</u></li>
+                                <li><u>Jobs</u></li>
+                                <li><u>Cookie Preferences</u></li>
+                                <li><u>Legal Notices</u></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <ul>
+                                <li><u>Account</u></li>
+                                <li><u>Ways to Watch</u></li>
+                                <li><u>Corporate Information</u></li>
+                                <li><u>Only on Netflix</u></li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <ul>
+                                <li><u>Media Centre</u></li>
+                                <li><u>Terms of Use</u></li>
+                                <li><u>Contact Us</u></li>
+                               
+                            </ul>
+                        </div>
+
+                    </div>
+<!--last part-->
+                     <div
+                                class="w-[70px] h-[32px] bg-black/40  border-[0.1px] rounded-sm text-normal text-white items-center ml-[150px] mt-[35px] ">
+                                <select name="languageselect" class="text-sm flex  ">
+                                    <option lang="en" label="English" value="en-IN" class="text-black ">English</option>
+                                    <option lang="hi" label="हिन्दी" value="hi-IN " class="text-black">हिन्दी</option>
+                                </select>
+                            </div>
+                            
+                            <p class="ml-[150px] text-normal mt-[30px]">Netflix India</p>
+                            <p class="ml-[150px] text-sm mt-[40px]">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="" class="text-blue-700">learn more</a></p>
+                                <div class="bg-black h-[110px]"></div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
